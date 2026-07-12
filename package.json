@@ -1,0 +1,10 @@
+{
+  "name": "fanza-favorites-actress-view",
+  "version": "0.1.163",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate-extension.mjs",
+    "package": "node scripts/package-extension.mjs"
+  }
+}

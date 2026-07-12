@@ -1,0 +1,10 @@
+.DS_Store
+dist/
+node_modules/
+
+# Local prototypes and unrelated extension experiments
+app/
+title-search-extension/
+scripts/check-title-search-extension.mjs
+store/
+tests/visual/
